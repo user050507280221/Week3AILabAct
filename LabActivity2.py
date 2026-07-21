@@ -14,6 +14,7 @@ def check_fast_lane(minutes_left, items, teacher_pass):
     else:
         return f"Use regular line. You have {minutes_left} minutes left."
 
+
 approved_counter = 0
 
 for student in students_in_line:

@@ -8,6 +8,7 @@ def check_borrowing(overdue_books, status):
     else:
         return "Invalid status input"
 
+
 successful_borrowers = 0
 
 while True:
